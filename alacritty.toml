@@ -1,0 +1,121 @@
+# Alacritty Configuration File (v0.15.1)
+# Save this as ~/.config/alacritty/alacritty.toml
+
+[window]
+# Startup Mode
+startup_mode = "Maximized"
+decorations = "none"
+
+# Window title
+title = "Alacritty"
+
+# Force dark title bar even on light system theme
+decorations_theme_variant = "Dark"
+
+# Window opacity
+opacity = 1.0
+
+[window.padding]
+x = 10
+y = 6
+
+[scrolling]
+# Maximum number of lines in the scrollback buffer
+history = 10000
+
+[font]
+# Font configuration
+normal = { family = "Hack", style = "Regular" }
+bold = { family = "Hack", style = "Bold" }
+italic = { family = "Hack", style = "Italic" }
+bold_italic = { family = "Hack", style = "Bold Italic" }
+
+# Point size
+size = 12.0
+
+[cursor]
+# Cursor style
+style = { shape = "Block", blinking = "Off" }
+
+# If this is true, the cursor will be rendered as a hollow box when the window is not focused
+unfocused_hollow = true
+
+[selection]
+# Save selected text to clipboard automatically
+save_to_clipboard = true
+
+[mouse]
+# If this is true, the cursor is temporarily hidden when typing
+hide_when_typing = true
+
+[keyboard]
+# Key bindings
+bindings = [
+    # Copy/Paste
+    { key = "C", mods = "Control|Shift", action = "Copy" },
+    { key = "V", mods = "Control|Shift", action = "Paste" },
+
+    # Font size
+    { key = "Plus", mods = "Control", action = "IncreaseFontSize" },
+    { key = "Minus", mods = "Control", action = "DecreaseFontSize" },
+    { key = "Key0", mods = "Control", action = "ResetFontSize" },
+
+    # Search
+    { key = "F", mods = "Control|Shift", action = "SearchForward" },
+    { key = "B", mods = "Control|Shift", action = "SearchBackward" },
+
+    # Spawn new instance
+    { key = "N", mods = "Control|Shift", action = "SpawnNewInstance" },
+]
+
+# SOLARIZED DARK (currently active)
+[colors]
+[colors.primary]
+background = "#002b36"
+foreground = "#839496"
+
+[colors.normal]
+black   = "#073642"
+red     = "#dc322f"
+green   = "#859900"
+yellow  = "#b58900"
+blue    = "#268bd2"
+magenta = "#d33682"
+cyan    = "#2aa198"
+white   = "#eee8d5"
+
+[colors.bright]
+black   = "#586e75"
+red     = "#cb4b16"
+green   = "#586e75"
+yellow  = "#657b83"
+blue    = "#839496"
+magenta = "#6c71c4"
+cyan    = "#93a1a1"
+white   = "#fdf6e3"
+
+# SOLARIZED LIGHT (uncomment to switch)
+# [colors]
+# [colors.primary]
+# background = "#fdf6e3"
+# foreground = "#586e75"
+# 
+# [colors.normal]
+# black   = "#073642"
+# red     = "#dc322f"
+# green   = "#859900"
+# yellow  = "#b58900"
+# blue    = "#268bd2"
+# magenta = "#d33682"
+# cyan    = "#2aa198"
+# white   = "#eee8d5"
+# 
+# [colors.bright]
+# black   = "#002b36"
+# red     = "#cb4b16"
+# green   = "#586e75"
+# yellow  = "#657b83"
+# blue    = "#839496"
+# magenta = "#6c71c4"
+# cyan    = "#93a1a1"
+# white   = "#fdf6e3"
